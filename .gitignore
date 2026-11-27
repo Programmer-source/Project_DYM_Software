@@ -1,14 +1,26 @@
+# dependencies & builds
 node_modules
 dist
-.vercel
+
+# secrets & Vercel project links (keep the example)
 .env*
 !.env.example
+.vercel
+llm-service/.vercel
+llm-service/.env*
+
+# portable toolchain (Node, JDK, Android SDK, Python venv, local models)
 .toolchain
+
+# Android build output & machine-specific paths
 android/app/build
 android/.gradle
 android/build
-*.log
+android/local.properties
 
-.vercel
-.env*
-llm-service/.vercel
+# Python
+__pycache__/
+*.pyc
+
+# logs
+*.log
