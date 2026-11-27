@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "regions": ["fra1"],
+  "functions": { "api/llm.py": { "maxDuration": 120, "memory": 2048 } }
+}

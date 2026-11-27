@@ -1,0 +1,38 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "framework": null,
+  "regions": [
+    "fra1"
+  ],
+  "functions": {
+    "api/main.ts": {
+      "maxDuration": 60
+    },
+    "api/forecast.py": {
+      "maxDuration": 60,
+      "memory": 1024,
+      "excludeFiles": "{node_modules/**,web/**,dist/**,server/**,ml/**,scripts/**,android/**,**/tests/**,**/test/**,**/*.pyi,**/__pycache__/**,**/sklearn/datasets/data/**,**/sklearn/datasets/descr/**,**/scipy/misc/**}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/forecast",
+      "destination": "/api/forecast"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "/api/main?__p=:path*"
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/cron",
+      "schedule": "0 3 * * *"
+    }
+  ]
+}

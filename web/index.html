@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="description" content="ДИМ — повітря біля входу, карта генераторів Києва" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <title>ДИМ</title>
+  <style>
+    html,body{margin:0;background:#f7f7fb}
+    @media (prefers-color-scheme:dark){html,body{background:#0f1117}}
+    #splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font:600 22px system-ui,sans-serif;color:#4f46e5;transition:opacity .35s}
+    #splash svg{width:72px;height:72px;animation:pulse 1.4s ease-in-out infinite}
+    @keyframes pulse{50%{transform:scale(.92);opacity:.8}}
+  </style>
+</head>
+<body>
+  <div id="splash"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#4f46e5"/><path d="M12 40c6-6 12-6 18 0s12 6 18 0M12 28c6-6 12-6 18 0s12 6 18 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></svg>ДИМ</div>
+  <div id="root"></div>
+  <script type="module" src="./src/main.tsx"></script>
+</body>
+</html>

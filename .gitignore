@@ -1,0 +1,14 @@
+node_modules
+dist
+.vercel
+.env*
+!.env.example
+.toolchain
+android/app/build
+android/.gradle
+android/build
+*.log
+
+.vercel
+.env*
+llm-service/.vercel

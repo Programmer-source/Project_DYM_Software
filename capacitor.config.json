@@ -1,0 +1,7 @@
+{
+  "appId": "ua.dym.app",
+  "appName": "ДИМ",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false },
+  "plugins": { "SplashScreen": { "launchShowDuration": 800, "backgroundColor": "#4f46e5" } }
+}

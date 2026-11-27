@@ -1,0 +1,10 @@
+*.log
+.env.local
+.env.production.local
+.toolchain
+android
+dist
+node_modules
+release
+scripts/make_icons.mjs
+llm-service
